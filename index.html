@@ -193,16 +193,16 @@ html{scroll-padding-top:72px}
  .switch .tabs{display:none}
  .switch{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:8px}
  html{scroll-padding-top:64px!important}
- .botnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;justify-content:space-around;padding:6px 4px max(6px,env(safe-area-inset-bottom));background:rgba(8,21,15,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(255,255,255,.1)}
+ .botnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;justify-content:space-around;padding:4px 4px max(4px,calc(env(safe-area-inset-bottom) - 20px));background:rgba(8,21,15,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(255,255,255,.1)}
  .botnav::after{content:"";position:absolute;left:0;right:0;top:100%;height:200px;background:#08150f;pointer-events:none}
  html{background:#08150f;min-height:100%}
  @media (display-mode:standalone){.botnav{background:#08150f}}
- .botnav a{border:0!important;background:none!important;padding:0!important;backdrop-filter:none!important;flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;color:#91a79a;text-decoration:none;font:600 11px Roboto,sans-serif;border-radius:12px}
+ .botnav a{border:0!important;background:none!important;padding:0!important;backdrop-filter:none!important;flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:44px;justify-content:center;color:#91a79a;text-decoration:none;font:600 11px Roboto,sans-serif;border-radius:12px}
  .botnav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
  .botnav a[aria-current=page]{color:var(--lamp)}
  .botnav a:focus-visible{outline:2px solid var(--lamp)}
- body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
- #tpKBar{bottom:calc(68px + env(safe-area-inset-bottom))!important}
+ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+ #tpKBar{bottom:calc(54px + max(0px,env(safe-area-inset-bottom) - 20px))!important}
  nav[aria-label="Abschnitte"]{display:none}
 }
 
